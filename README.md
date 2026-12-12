@@ -1,36 +1,36 @@
-# 🧠 Pixora | Image Generator
+# Pixora | Image Generator
 
 **Pixora** is a responsive AI powered image generation web application built with React, Tailwind CSS, and Vite. It allows users to generate images from text prompts using a REST API. Users can select different AI models, adjust image ratios, view loading states, download generated images, and manage their downloaded gallery, all in one smooth interface.
 
 ---
 
-## [🌐 Live Demo](https://dine-out-nine-navy.vercel.app)
+## [Live Demo](https://pixora-g.vercel.app/)
 
 ---
 
 ---
 
-## 📌 Features
+## Features
 
-- 🛒 **Order Food** – Users can order items (Pizza, Burger, etc.)  
-- ✍️ **Customer Details** – Input customer name during order  
-- 📊 **Order Details Panel** – Displays all orders with customer name, quantity, and status  
-- 🔄 **Order Management** – Update status (Pending ➝ Delivered)  
-- ❌ **Delete Orders** – Remove unwanted orders  
-- 🔍 **Filter Orders** – View:
+- **Order Food** Users can order items (Pizza, Burger, etc.)  
+- **Customer Details** Input customer name during order  
+- **Order Details Panel** Displays all orders with customer name, quantity, and status  
+- **Order Management** Update status (Pending ➝ Delivered)  
+- **Delete Orders** Remove unwanted orders  
+- **Filter Orders** View:
   - All Orders  
   - Pending Orders  
   - Delivered Orders  
-- 📈 **Order Summary** – Shows:
+- **Order Summary** – Shows:
   - Total Orders  
   - Pending Orders  
   - Delivered Orders  
-- ⚡ **Real-time Updates** – Summary and filters update synchronously with actions  
-- 📱 **Responsive Design** – Works seamlessly on all devices  
+- **Real-time Updates** Summary and filters update synchronously with actions  
+- **Responsive Design** Works seamlessly on all devices  
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **React 19**
 - **Tailwind CSS 4**
@@ -39,7 +39,7 @@
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 dine-out
@@ -82,7 +82,7 @@ dine-out
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 ```json
 "dependencies": {
@@ -98,19 +98,19 @@ dine-out
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
-### 🖼️ Full Preview
+### Full Preview
 ![Preview](./src/assets/preview/hero.png)
 
 ---
 
-## 👥 How to Clone, Setup & Run
+## How to Clone, Setup & Run
 
-### 📥 Clone the Repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/devo-ab/dine-out.git
+git clone https://github.com/avijitbwas/pixora.git
 cd dine-out
 ```
 
@@ -132,12 +132,26 @@ npm run build
 npm run preview
 ```
 
-# 👤 Author
-# Avi Jit
+# Author
+# Avijit Biswas
 ## :mailbox: Reach me out
 <p align="left">
-<a href="https://linkedin.com/in/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="itsavijitb" height="30" width="40" /></a>
-<a href="https://twitter.com/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="itsavijitb" height="30" width="40" /></a>
-<a href="https://facebook.com/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="itsavijitb" height="30" width="40" /></a>
-<a href="https://instagram.com/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="itsavijitb" height="30" width="40" /></a>
+<a href="avijit0ae@gmail.com" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/mail.png" alt="Email" height="35" width="35" />
+</a>
+<a href="https://www.linkedin.com/in/avijitbwasb" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/linkedin.png" alt="LinkedIn" height="35" width="35" />
+</a>
+<a href="https://discord.com/users/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/discord.png" alt="Discord" height="35" width="35" />
+</a>
+<a href="https://x.com/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/x.png" alt="X" height="35" width="35" />
+</a>
+<a href="https://www.instagram.com/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/instagram.png" alt="Instagram" height="35" width="35" />
+</a>
+<a href="https://www.facebook.com/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/facebook.png" alt="Facebook" height="35" width="35" />
+</a>
 </p>
