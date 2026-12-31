@@ -1,6 +1,6 @@
 # Pixora | Image Generator
 
-**Pixora** is a responsive AI powered image generation web application built with React, Tailwind CSS, and Vite. It allows users to generate images from text prompts using a REST API. Users can select different AI models, adjust image ratios, view loading states, download generated images, and manage their downloaded gallery, all in one smooth interface.
+**Pixora** is a responsive AI-powered image generation web application built with React, Tailwind CSS, and Vite. It allows users to generate images from text prompts using a REST API. Users can select different AI models, adjust image ratios, view loading states, download generated images, and manage their downloaded gallery, all in one smooth interface.
 
 ---
 
@@ -8,25 +8,15 @@
 
 ---
 
----
-
 ## Features
 
-- **Order Food** Users can order items (Pizza, Burger, etc.)  
-- **Customer Details** Input customer name during order  
-- **Order Details Panel** Displays all orders with customer name, quantity, and status  
-- **Order Management** Update status (Pending ➝ Delivered)  
-- **Delete Orders** Remove unwanted orders  
-- **Filter Orders** View:
-  - All Orders  
-  - Pending Orders  
-  - Delivered Orders  
-- **Order Summary** – Shows:
-  - Total Orders  
-  - Pending Orders  
-  - Delivered Orders  
-- **Real-time Updates** Summary and filters update synchronously with actions  
-- **Responsive Design** Works seamlessly on all devices  
+- **Text to Image** Generate images from text prompts using a REST API
+- **Model Selection** Choose between different AI models
+- **Image Ratios** Adjust the aspect ratio of generated images
+- **Loading States** See the progress state while an image is being generated
+- **Download Images** Save generated images to your device
+- **Gallery Management** Manage your downloaded images in one place
+- **Responsive Design** Works seamlessly on all devices
 
 ---
 
@@ -96,8 +86,6 @@ dine-out
 
 ---
 
----
-
 ## Screenshots
 
 ### Full Preview
@@ -111,7 +99,7 @@ dine-out
 
 ```bash
 git clone https://github.com/avijitbwas/pixora.git
-cd dine-out
+cd pixora
 ```
 
 ### Install Dependencies
@@ -132,11 +120,11 @@ npm run build
 npm run preview
 ```
 
-# Author
+# 👤 Author
 # Avijit Biswas
 ## :mailbox: Reach me out
 <p align="left">
-<a href="avijit0ae@gmail.com" target="_blank">
+<a href="mailto:avijit0ae@gmail.com" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/mail.png" alt="Email" height="35" width="35" />
 </a>
 <a href="https://www.linkedin.com/in/avijitbwasb" target="_blank">
